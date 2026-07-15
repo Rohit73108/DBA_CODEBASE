@@ -2,6 +2,8 @@ let div=document.createElement("div")
 let h1=document.createElement("h1");
 let h2=document.createElement("h1")
 
+
+
 function clock(){
     let time=new  Date();
     // console.log(time);
@@ -18,6 +20,12 @@ function clock(){
 }
 div.appendChild(h1)
 document.body.appendChild(div)
+Object.assign(div.style ,{
+    color:"red",
+    backgroundColor:"blue",
+    
+
+})
 div.appendChild(h2)
 document.body.appendChild(div)
 clock();
