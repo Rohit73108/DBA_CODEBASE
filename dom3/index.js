@@ -23,7 +23,10 @@ document.getElementById("btn").addEventListener('click', ()=>{
 
          dlt.addEventListener('click', ()=>{
             li.remove();
+
+            
          })
+         task.value="";
 
          li.appendChild(complete)
          li.appendChild(dlt)
