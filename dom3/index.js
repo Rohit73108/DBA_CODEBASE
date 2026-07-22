@@ -1,6 +1,7 @@
 let task=document.getElementById("task");
 console.log(task);
 let list=document.getElementById("list")
+let btn=document.getElementById("btn");
 
 
 // 
@@ -33,6 +34,15 @@ document.getElementById("btn").addEventListener('click', ()=>{
          list.appendChild(li)
 
     }
+    task.addEventListener("keypress" , (e)=>{
+          console.log(e);
+          if(e.key==="Enter"){
+            console.log(e);
+            btn.click()
+          }
+          
+    })
+
     
     
 })
